@@ -1,0 +1,241 @@
+order_id,date,product,city,quantity,unit_price,amount
+1055,2026-09-02,notebook,mumbai,2,60,120.0
+1198,2026-11-30,water bottle,lucknow,3,299,897.0
+1017,2026-12-13,notebook,kanpur,5,60,300.0
+1095,2026-08-11,calculator,jaipur,4,450,1800.0
+1206,2026-12-01,notebook,delhi,3,60,180.0
+1187,2026-10-31,backpack,lucknow,1,850,850.0
+1033,2026-11-06,phone case,mumbai,1,249,249.0
+1010,2026-09-06,desk lamp,kanpur,5,699,3495.0
+1142,2026-08-26,water bottle,delhi,4,299,1196.0
+1104,2026-09-23,calculator,lucknow,3,450,1350.0
+1137,2026-10-15,notebook,jaipur,4,60,240.0
+1088,2026-08-11,phone case,mumbai,4,249,996.0
+1219,2026-12-08,backpack,lucknow,3,850,2550.0
+1073,2026-08-22,phone case,delhi,3,249,747.0
+1229,2026-09-09,phone case,jaipur,3,249,747.0
+1040,2026-08-02,notebook,mumbai,5,60,300.0
+1158,2026-10-10,calculator,lucknow,5,450,2250.0
+1134,2026-09-20,calculator,lucknow,2,450,900.0
+1209,2026-11-25,notebook,jaipur,4,60,240.0
+1226,2026-10-15,desk lamp,pune,2,699,1398.0
+1001,2026-12-11,notebook,kanpur,2,60,120.0
+1068,2026-07-15,calculator,lucknow,2,450,
+1032,2026-10-25,notebook,kanpur,3,60,180.0
+1192,2026-12-03,headphones,kanpur,5,1499,7495.0
+1172,2026-09-09,water bottle,mumbai,2,299,598.0
+1183,2026-09-14,pen pack,lucknow,1,40,40.0
+1197,2026-11-19,notebook,lucknow,4,60,240.0
+1144,2026-08-12,desk lamp,pune,5,699,3495.0
+1116,2026-12-03,phone case,mumbai,4,249,996.0
+1218,2026-07-14,notebook,delhi,4,60,240.0
+1027,2026-08-09,headphones,jaipur,4,1499,5996.0
+1081,2026-07-03,phone case,mumbai,1,249,249.0
+1108,2026-11-25,notebook,lucknow,4,60,240.0
+1090,2026-11-17,notebook,delhi,5,60,300.0
+1067,2026-10-31,water bottle,jaipur,2,299,598.0
+1022,2026-09-19,pen pack,mumbai,4,40,160.0
+1046,2026-08-28,water bottle,lucknow,1,299,299.0
+1115,2026-07-01,pen pack,lucknow,5,40,200.0
+1162,2026-07-18,water bottle,delhi,4,299,1196.0
+1195,2026-07-26,calculator,lucknow,2,450,900.0
+1185,2026-11-19,pen pack,pune,4,40,160.0
+1238,2026-09-23,desk lamp,jaipur,4,699,2796.0
+1199,2026-09-11,phone case,mumbai,2,249,498.0
+1214,2026-12-17,calculator,jaipur,5,450,2250.0
+1026,2026-11-08,water bottle,jaipur,1,299,299.0
+1097,2026-12-19,desk lamp,jaipur,3,699,2097.0
+1023,2026-08-06,pen pack,delhi,5,40,200.0
+1141,2026-11-15,phone case,mumbai,5,249,1245.0
+1035,2026-08-20,notebook,jaipur,5,60,300.0
+1125,2026-10-17,pen pack,jaipur,5,40,200.0
+1221,2026-08-01,notebook,kanpur,2,60,120.0
+1007,2026-08-10,phone case,delhi,2,249,498.0
+1167,2026-09-21,desk lamp,jaipur,1,699,699.0
+1112,2026-11-07,pen pack,delhi,4,40,160.0
+1056,2026-10-17,notebook,mumbai,1,60,60.0
+1179,2026-09-17,pen pack,lucknow,2,40,80.0
+1101,2026-08-27,notebook,lucknow,3,60,180.0
+1152,2026-07-08,calculator,lucknow,1,450,450.0
+1170,2026-11-04,desk lamp,lucknow,2,699,1398.0
+1235,2026-07-12,pen pack,mumbai,4,40,160.0
+1166,2026-10-28,backpack,kanpur,3,850,2550.0
+1160,2026-12-01,phone case,jaipur,5,249,
+1163,2026-11-03,notebook,pune,4,60,240.0
+1085,2026-11-03,pen pack,pune,1,40,40.0
+1228,2026-11-08,phone case,lucknow,1,249,249.0
+1193,2026-10-06,backpack,mumbai,5,850,4250.0
+1105,2026-08-15,water bottle,pune,1,299,299.0
+1130,2026-11-18,backpack,lucknow,4,850,3400.0
+1054,2026-10-12,phone case,jaipur,1,249,249.0
+1138,2026-11-27,calculator,lucknow,5,450,2250.0
+1188,2026-09-03,calculator,mumbai,1,450,450.0
+1127,2026-10-25,notebook,mumbai,5,60,300.0
+1050,2026-11-25,water bottle,jaipur,4,299,1196.0
+1154,2026-11-22,calculator,mumbai,3,450,1350.0
+1031,2026-12-12,pen pack,delhi,2,40,80.0
+1200,2026-09-06,phone case,kanpur,2,249,498.0
+1086,2026-07-24,headphones,jaipur,1,1499,1499.0
+1064,2026-12-17,phone case,lucknow,3,249,747.0
+1100,2026-09-28,pen pack,jaipur,2,40,80.0
+1005,2026-08-20,phone case,kanpur,4,249,996.0
+1215,2026-07-10,water bottle,delhi,3,299,897.0
+1018,2026-09-01,notebook,delhi,5,60,300.0
+1234,2026-08-31,water bottle,lucknow,4,299,1196.0
+1053,2026-12-20,phone case,kanpur,1,249,249.0
+1180,2026-09-19,notebook,mumbai,2,60,120.0
+1039,2026-07-22,phone case,jaipur,5,249,1245.0
+1210,2026-11-10,phone case,pune,2,249,498.0
+1121,2026-07-07,notebook,pune,5,60,
+1153,2026-12-07,notebook,lucknow,1,60,60.0
+1083,2026-08-09,pen pack,kanpur,3,40,120.0
+1029,2026-11-13,pen pack,mumbai,1,40,40.0
+1079,2026-09-11,notebook,jaipur,3,60,180.0
+1042,2026-08-24,calculator,jaipur,2,450,900.0
+1131,2026-10-24,pen pack,delhi,3,40,120.0
+1155,2026-10-03,notebook,kanpur,1,60,60.0
+1004,2026-08-25,pen pack,kanpur,5,40,200.0
+1182,2026-11-12,headphones,pune,2,1499,2998.0
+1132,2026-11-11,water bottle,lucknow,4,299,1196.0
+1146,2026-12-17,notebook,kanpur,2,60,120.0
+1014,2026-09-13,calculator,jaipur,1,450,450.0
+1110,2026-10-02,backpack,pune,3,850,2550.0
+1082,2026-08-04,pen pack,pune,5,40,200.0
+1161,2026-07-11,pen pack,delhi,3,40,120.0
+1075,2026-09-19,calculator,pune,1,450,450.0
+1196,2026-09-06,phone case,lucknow,2,249,498.0
+1122,2026-07-19,water bottle,pune,5,299,1495.0
+1231,2026-11-28,water bottle,kanpur,2,299,598.0
+1135,2026-08-29,pen pack,lucknow,2,40,80.0
+1048,2026-07-19,water bottle,delhi,4,299,1196.0
+1165,2026-12-05,desk lamp,mumbai,4,699,2796.0
+1016,2026-08-11,pen pack,lucknow,3,40,120.0
+1069,2026-07-18,headphones,kanpur,2,1499,2998.0
+1143,2026-07-08,backpack,kanpur,4,850,3400.0
+1002,2026-08-27,notebook,lucknow,5,60,300.0
+1123,2026-08-19,phone case,delhi,4,249,996.0
+1173,2026-07-22,pen pack,delhi,5,40,200.0
+1237,2026-11-04,calculator,lucknow,5,450,2250.0
+1222,2026-08-10,pen pack,lucknow,4,40,160.0
+1072,2026-12-16,water bottle,mumbai,3,299,897.0
+1103,2026-09-28,headphones,delhi,5,1499,7495.0
+1191,2026-07-22,calculator,lucknow,4,450,1800.0
+1186,2026-07-27,desk lamp,mumbai,4,699,2796.0
+1126,2026-10-27,notebook,delhi,1,60,60.0
+1093,2026-12-18,notebook,jaipur,4,60,240.0
+1133,2026-07-20,phone case,lucknow,3,249,747.0
+1230,2026-11-07,pen pack,lucknow,3,40,120.0
+1058,2026-07-13,phone case,mumbai,1,249,249.0
+1211,2026-11-27,backpack,jaipur,1,850,850.0
+1020,2026-08-28,desk lamp,jaipur,4,699,2796.0
+1202,2026-09-07,desk lamp,lucknow,2,699,1398.0
+1030,2026-07-30,phone case,mumbai,3,249,747.0
+1087,2026-07-01,pen pack,lucknow,3,40,
+1184,2026-11-14,notebook,lucknow,1,60,60.0
+1205,2026-09-08,water bottle,mumbai,1,299,299.0
+1024,2026-11-15,pen pack,mumbai,5,40,200.0
+1070,2026-10-12,notebook,pune,2,60,120.0
+1129,2026-12-04,desk lamp,pune,4,699,2796.0
+1227,2026-10-25,water bottle,delhi,5,299,1495.0
+1194,2026-10-18,pen pack,kanpur,5,40,200.0
+1139,2026-10-06,water bottle,pune,3,299,897.0
+1212,2026-10-29,pen pack,delhi,1,40,40.0
+1052,2026-10-17,backpack,jaipur,1,850,850.0
+1220,2026-11-18,notebook,delhi,4,60,240.0
+1107,2026-10-20,headphones,mumbai,4,1499,5996.0
+1236,2026-10-07,calculator,jaipur,2,450,900.0
+1176,2026-10-12,phone case,delhi,5,249,1245.0
+1034,2026-12-08,pen pack,kanpur,5,40,200.0
+1094,2026-12-06,phone case,pune,2,249,498.0
+1149,2026-09-10,phone case,jaipur,3,249,747.0
+1009,2026-10-06,notebook,jaipur,5,60,300.0
+1113,2026-09-14,water bottle,lucknow,4,299,1196.0
+1080,2026-12-04,calculator,jaipur,5,450,2250.0
+1011,2026-08-01,calculator,delhi,5,450,2250.0
+1025,2026-10-11,pen pack,pune,2,40,80.0
+1036,2026-11-13,calculator,mumbai,4,450,1800.0
+1189,2026-10-11,water bottle,mumbai,1,299,299.0
+1216,2026-07-30,calculator,delhi,5,450,2250.0
+1049,2026-08-24,water bottle,kanpur,5,299,1495.0
+1057,2026-10-22,desk lamp,jaipur,1,699,699.0
+1091,2026-08-07,backpack,lucknow,3,850,2550.0
+1168,2026-09-10,desk lamp,delhi,4,699,2796.0
+1059,2026-07-24,calculator,jaipur,2,450,900.0
+1201,2026-10-17,notebook,lucknow,2,60,
+1213,2026-08-11,pen pack,kanpur,3,40,120.0
+1156,2026-08-11,calculator,lucknow,1,450,450.0
+1013,2026-11-25,notebook,lucknow,2,60,120.0
+1225,2026-11-05,calculator,delhi,3,450,1350.0
+1223,2026-07-24,pen pack,jaipur,1,40,40.0
+1071,2026-11-26,headphones,kanpur,4,1499,5996.0
+1102,2026-09-10,desk lamp,pune,3,699,
+1169,2026-11-23,headphones,delhi,1,1499,1499.0
+1006,2026-08-26,backpack,delhi,1,850,850.0
+1190,2026-08-08,notebook,mumbai,3,60,180.0
+1233,2026-11-17,pen pack,pune,2,40,80.0
+1148,2026-08-24,water bottle,delhi,4,299,1196.0
+1239,2026-07-26,water bottle,mumbai,2,299,598.0
+1147,2026-10-27,notebook,delhi,3,60,180.0
+1217,2026-07-01,phone case,mumbai,4,249,996.0
+1061,2026-07-16,notebook,lucknow,4,60,240.0
+1028,2026-11-30,notebook,delhi,4,60,240.0
+1124,2026-09-01,notebook,kanpur,1,60,60.0
+1099,2026-10-29,pen pack,jaipur,4,40,160.0
+1051,2026-08-18,notebook,kanpur,3,60,180.0
+1078,2026-09-28,desk lamp,jaipur,3,699,2097.0
+1117,2026-12-20,pen pack,mumbai,2,40,80.0
+1065,2026-08-25,calculator,mumbai,5,450,2250.0
+1177,2026-10-03,water bottle,mumbai,4,299,1196.0
+1109,2026-07-01,water bottle,jaipur,2,299,598.0
+1208,2026-11-28,calculator,pune,3,450,1350.0
+1240,2026-10-13,desk lamp,pune,1,699,699.0
+1151,2026-09-28,pen pack,lucknow,1,40,40.0
+1089,2026-11-21,notebook,lucknow,2,60,120.0
+1019,2026-08-26,phone case,jaipur,1,249,249.0
+1041,2026-08-12,pen pack,jaipur,4,40,160.0
+1140,2026-10-08,desk lamp,pune,4,699,2796.0
+1174,2026-08-31,phone case,kanpur,4,249,996.0
+1074,2026-10-10,notebook,kanpur,4,60,240.0
+1120,2026-12-20,pen pack,jaipur,2,40,80.0
+1003,2026-07-23,water bottle,lucknow,1,299,299.0
+1171,2026-09-29,phone case,delhi,5,249,1245.0
+1207,2026-12-02,pen pack,lucknow,5,40,200.0
+1118,2026-12-16,notebook,mumbai,5,60,300.0
+1066,2026-07-16,phone case,lucknow,5,249,1245.0
+1164,2026-08-09,backpack,kanpur,3,850,2550.0
+1119,2026-09-24,notebook,pune,2,60,120.0
+1060,2026-10-13,water bottle,lucknow,4,299,1196.0
+1037,2026-07-05,notebook,delhi,3,60,180.0
+1150,2026-07-21,water bottle,kanpur,1,299,299.0
+1128,2026-11-21,headphones,pune,4,1499,5996.0
+1062,2026-09-06,calculator,jaipur,3,450,1350.0
+1159,2026-12-08,pen pack,kanpur,3,40,120.0
+1098,2026-08-10,phone case,lucknow,1,249,249.0
+1157,2026-09-18,water bottle,pune,4,299,1196.0
+1021,2026-09-07,notebook,pune,5,60,300.0
+1045,2026-08-27,notebook,lucknow,5,60,300.0
+1044,2026-10-21,calculator,mumbai,2,450,900.0
+1047,2026-08-28,notebook,lucknow,3,60,180.0
+1203,2026-09-17,headphones,jaipur,3,1499,4497.0
+1175,2026-10-23,phone case,lucknow,2,249,498.0
+1145,2026-11-14,notebook,delhi,5,60,300.0
+1106,2026-07-28,headphones,delhi,3,1499,4497.0
+1136,2026-07-17,backpack,delhi,4,850,3400.0
+1063,2026-10-17,phone case,kanpur,5,249,1245.0
+1038,2026-08-31,notebook,jaipur,1,60,60.0
+1111,2026-12-07,pen pack,jaipur,3,40,120.0
+1096,2026-07-07,notebook,pune,4,60,240.0
+1092,2026-07-11,calculator,lucknow,2,450,900.0
+1076,2026-10-26,headphones,mumbai,1,1499,1499.0
+1015,2026-10-06,pen pack,kanpur,3,40,120.0
+1204,2026-10-21,notebook,kanpur,4,60,240.0
+1084,2026-08-22,phone case,jaipur,5,249,1245.0
+1012,2026-09-14,desk lamp,kanpur,3,699,2097.0
+1008,2026-08-25,calculator,delhi,1,450,450.0
+1232,2026-10-23,water bottle,delhi,5,299,1495.0
+1077,2026-07-19,water bottle,mumbai,2,299,598.0
+1178,2026-11-18,pen pack,kanpur,3,40,
+1043,2026-09-18,backpack,kanpur,3,850,2550.0
+1114,2026-08-14,headphones,delhi,5,1499,7495.0
+1224,2026-10-27,calculator,kanpur,2,450,900.0
+1181,2026-08-19,pen pack,mumbai,5,40,200.0
