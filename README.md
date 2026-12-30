@@ -2,24 +2,24 @@
 
 A data analysis project that turns a messy sales file into clear answers a shop owner can use: what sells best, where, and when.
 
+**Live demo:** APP-LINK:https://ansh-sales-dashboard.streamlit.app/
+
 > **Note:** all data in this project is **made-up sample data**. It is not from a real business.
 
-## Status
+## What it shows
 
-In progress. The data is cleaned and the questions are planned. The analysis and the dashboard are coming next.
+An interactive dashboard with three key numbers (total revenue, average order value, number of orders) and four charts (revenue per product, per city and per month, and units sold per product). A sidebar lets you filter by city, product and month range, and everything updates to match.
 
-## Questions this dashboard answers
+## Key findings
 
-1. What is the total revenue?
-2. Which product earns the most?
-3. Which city buys the most?
-4. How does revenue change month by month?
-5. What is the average order value?
-6. Which product sells the most units?
+- Total revenue is Rs 251,378 across 240 orders, with an average order value of Rs 1,047.41.
+- **Headphones** earn the most (Rs 65,956) but sold only 44 units. **Notebooks** sold the most units (171) but earn little (Rs 10,260).
+- **Delhi** is the best city (Rs 50,874), and August is the best month (Rs 50,145).
+- December looks low only because the data stops around 20 December.
 
 ## The data
 
-`sales_data.csv` has 246 orders from July to December 2026, with these columns:
+`sales_data.csv` has 246 orders from July to December 2026. It is messy on purpose: extra spaces, mixed capitals, duplicate rows and missing or invalid amounts.
 
 | Column | Meaning |
 | --- | --- |
@@ -31,25 +31,41 @@ In progress. The data is cleaned and the questions are planned. The analysis and
 | `unit_price` | Price of one unit in rupees |
 | `amount` | Order total in rupees |
 
-The raw file is messy on purpose: extra spaces, mixed capitals, duplicate rows and some missing or invalid amounts.
-
 ## Cleaning
 
-The raw data was cleaned with my own [Spreadsheet Cleaner](https://github.com/Ansh-0103/spreadsheet-cleaner). The cleaned file is `sales_data_clean.csv`:
+The raw data was cleaned with my own [Spreadsheet Cleaner](https://github.com/Ansh-0103/spreadsheet-cleaner), which produced `sales_data_clean.csv`:
 
-- 246 rows before, 240 after
-- 6 duplicate rows removed
-- 7 amounts missing or invalid, reported but not yet filled
+- 246 rows before, 240 after (6 duplicate rows removed)
+- 7 amounts were missing or invalid. They are filled with `quantity x unit_price`, after checking that this rule holds for every order that has an amount.
 
-## Tools
+## Files
 
-- Python
-- pandas
-- (Excel, SQL and Streamlit are planned for later steps)
+| File | What it does |
+| --- | --- |
+| `analysis.py` | Functions that answer each question with pandas |
+| `app.py` | The Streamlit dashboard, built on those functions |
+| `report.py` | Builds an Excel report, `sales_report.xlsx` |
+| `queries.sql` | The same questions answered in SQL (MySQL) |
+| `sales_data.csv` | Raw sample data |
+| `sales_data_clean.csv` | Cleaned data used by the dashboard |
 
-## Setup
+## Run it on your computer
 
 ```
 pip install -r requirements.txt
+streamlit run app.py
 ```
 
+To build the Excel report:
+
+```
+python report.py
+```
+
+## Tools
+
+Python, pandas, openpyxl, Streamlit, SQL (MySQL), Excel.
+
+## Note
+
+The live demo runs on Streamlit Community Cloud's free plan. If nobody has opened it for a while, it may be asleep, so click the button to wake it up and wait a moment.
